@@ -1,0 +1,35 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+_*
+`npm-debug.log`
+
+# IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Flutter
+.metadata
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+doc/api/
+
+# Web
+.dart_tool/
+
+# Firebase
+.firebase/
+
+# Android
+/android/app/src/main/assets/flutter_assets/lib/firebase_options.dart

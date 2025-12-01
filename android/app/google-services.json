@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "970258017440",
+    "firebase_url": "https://ddd-tracker-geo-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "ddd-tracker-geo",
+    "storage_bucket": "ddd-tracker-geo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:970258017440:android:ccf7d66b6eda8b78612dc5",
+        "android_client_info": {
+          "package_name": "com.example.ddd_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHQX8KOF3xcuP5e5ywcY6QesNZJr1LaKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:970258017440:android:28ebac93d329b23d612dc5",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHQX8KOF3xcuP5e5ywcY6QesNZJr1LaKA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

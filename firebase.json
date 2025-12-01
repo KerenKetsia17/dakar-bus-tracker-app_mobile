@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"ddd-tracker-geo","appId":"1:970258017440:android:28ebac93d329b23d612dc5","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"ddd-tracker-geo","configurations":{"android":"1:970258017440:android:28ebac93d329b23d612dc5","web":"1:970258017440:web:0cd180a2ed87fe47612dc5"}}}}}}
